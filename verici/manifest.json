@@ -1,6 +1,6 @@
 {
   "name": "Headtracker Verici",
-  "version": "5f2f103",
+  "version": "3252929",
   "builds": [
     {
       "chipFamily": "ESP32-C3",
